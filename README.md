@@ -3,25 +3,24 @@ Run an Alpine Linux userspace on a rooted webOS TV using chroot. Access it via S
 
 Alpine Linux on WebOS.
 
-#What does this actually do?
+## What does this actually do?
 Following these steps you can actually get Alpine Linux on an USB drive using the resources of your webOS TV, so yes, it runs in your TV, but it doesn't replace or displays anything in screen.
 
-#Tested device
+## Tested device
 
-**TV:** LG 28MT49S-PZS
-**webOS:** 3.9.3-63015
-**Architecture:** ARMv7 (32-bit)
-**Platform:** MStar Mustang
-**Kernel:** Linux 4.4.3-78.drd4tv.2
+- **TV:** LG 28MT49S-PZS
+- **webOS:** 3.9.3-63015
+- **Architecture:** ARMv7 (32-bit)
+- **Platform:** MStar Mustang
+- **Kernel:** Linux 4.4.3-78.drd4tv.2
 
-#Requirements
+## Requirements
 - A Linux computer.
 - A USB drive, recommended 8GB of space or more.
 - A rooted webOS TV. (In my case with DejaVuln).
 - A Linux/macOS computer with ssh installed or an Android phone with Termux and ssh installed (To access Alpine).
 - Some patience, and be bored.
 
-## Steps
 
 ## Preparation
 1. Power On your TV (you can imagine it if you want).
