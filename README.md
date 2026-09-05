@@ -3,6 +3,10 @@ Run an Alpine Linux userspace on a rooted webOS TV using chroot. Access it via S
 
 Alpine Linux on WebOS.
 
+<img width="1246" height="722" alt="fastfetch_on_alpine-webos" src="https://github.com/user-attachments/assets/f3d0df30-064c-4302-9729-0535489de50e" />
+
+
+
 ## What does this actually do?
 Following these steps you can actually get Alpine Linux on an USB drive using the resources of your webOS TV, so yes, it runs in your TV, but it doesn't replace or displays anything in screen.
 
