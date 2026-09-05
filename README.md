@@ -73,8 +73,9 @@ Following these steps you can actually get Alpine Linux on an USB drive using th
 - You can use the uploaded script to acces more easily to alpine. You can install it to the TV filesystem with wget.
 - This may not work in all TVs and all webOS versions.
 - This is my first project, so there may be mistakes. If you find one, please open an issue.
-- I used AI as a learning and troubleshooting tool while working on this project.
+- I used AI as a learning and troubleshooting tool for some things.
 - I'm not english native, don't expect very good english level here.
+- I'm not responsible if you nuke random files or if you don't follow the steps.
 
 ## Recommendations
 - Be really bored.
